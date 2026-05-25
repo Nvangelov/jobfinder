@@ -1,0 +1,160 @@
+.hero {
+    min-height: calc(100vh - 90px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 0 80px;
+    background: radial-gradient(circle at top center, rgba(195, 244, 0, 0.14), transparent 22%),
+                linear-gradient(180deg, rgba(10, 14, 22, 0.98), rgba(11, 15, 23, 0.98));
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-content {
+    max-width: 760px;
+    text-align: center;
+    padding: 48px 32px;
+    border-radius: 32px;
+    background: rgba(10, 14, 22, 0.86);
+    box-shadow: 0 32px 80px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(20px);
+}
+
+.eyebrow {
+    display: inline-flex;
+    margin-bottom: 18px;
+    padding: 10px 18px;
+    background: rgba(195, 244, 0, 0.1);
+    border: 1px solid rgba(195, 244, 0, 0.18);
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 0.78rem;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.hero h1 {
+    font-size: clamp(2.8rem, 5vw, 3.8rem);
+    line-height: 1.02;
+    margin: 24px 0 24px;
+    color: #ffffff;
+}
+
+.hero p {
+    color: #cbd5e1;
+    font-size: 1.05rem;
+    line-height: 1.85;
+    max-width: 720px;
+    margin: 0 auto 32px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+.hero-actions .btn-primary,
+.hero-actions .btn-outline {
+    min-width: 170px;
+}
+
+.intro-card {
+    padding: 42px;
+    background: rgba(10, 14, 22, 0.9);
+    border: 1px solid rgba(195, 244, 0, 0.08);
+    box-shadow: 0 28px 60px rgba(0, 0, 0, 0.2);
+}
+
+.intro-card h2 {
+    font-size: 2rem;
+    margin-bottom: 18px;
+    color: #ffffff;
+}
+
+.intro-card p {
+    color: #d1d9e6;
+    line-height: 1.8;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+}
+
+.service-card {
+    padding: 32px;
+    background: rgba(10, 14, 22, 0.9);
+    border: 1px solid rgba(195, 244, 0, 0.08);
+    transition: transform 0.28s ease, box-shadow 0.28s ease, background-color 0.28s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    background: rgba(16, 24, 40, 0.95);
+    box-shadow: 0 26px 58px rgba(0, 0, 0, 0.22);
+}
+
+.jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.job-card {
+    background: rgba(10, 14, 22, 0.92);
+    border: 1px solid rgba(195, 244, 0, 0.08);
+    border-radius: 28px;
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.18);
+}
+
+.job-card h3,
+.job-card p,
+.job-card .job-meta {
+    color: #d1d9e6;
+}
+
+.job-badge {
+    background: rgba(195, 244, 0, 0.14);
+    color: var(--primary);
+}
+
+.job-price {
+    color: var(--primary);
+}
+
+.filter-panel {
+    background: rgba(10, 14, 22, 0.9);
+    border: 1px solid rgba(195, 244, 0, 0.08);
+    border-radius: 26px;
+    padding: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.filter-panel h3 {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #ffffff;
+}
+
+@media (max-width: 860px) {
+    .hero {
+        padding: 68px 0 60px;
+    }
+    .hero-content {
+        padding: 36px 24px;
+    }
+    .intro-card,
+    .service-card,
+    .job-card,
+    .filter-panel {
+        border-radius: 24px;
+    }
+}
+

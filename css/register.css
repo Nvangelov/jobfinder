@@ -1,0 +1,39 @@
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-card {
+    margin: 60px auto;
+    max-width: 540px;
+    padding: 48px;
+    background: var(--surface);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+}
+
+.auth-card h2 {
+    margin-bottom: 12px;
+    color: var(--white);
+}
+
+.auth-card p {
+    color: var(--muted);
+    margin-bottom: 24px;
+}
+
+.form-note {
+    margin-top: 20px;
+    color: var(--muted);
+}
+
+.form-note a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.form-note a:hover {
+    text-decoration: underline;
+}
